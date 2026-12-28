@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T18:56:40.249Z",
+  "generated": "2026-12-28T19:01:18.788Z",
   "files": [
     {
       "path": "/blog-media/safe-diffusion-r1/image-01.png",
@@ -306,6 +306,12 @@
       "name": "wave-transport.mp4",
       "folder": "showcase-media/physics-gen",
       "type": "video"
+    },
+    {
+      "path": "/uploads/publications/embraio-de4db8f3.jpg",
+      "name": "embraio-de4db8f3.jpg",
+      "folder": "uploads/publications",
+      "type": "image"
     },
     {
       "path": "/uploads/publications/screenshot-2026-12-28-at-10-25-46-pm-b917f2ca.png",
