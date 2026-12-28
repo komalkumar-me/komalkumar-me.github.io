@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T19:26:38.222Z",
+  "generated": "2026-12-28T19:47:55.149Z",
   "files": [
     {
       "path": "/blog-media/safe-diffusion-r1/image-01.png",
@@ -312,6 +312,12 @@
       "name": "embraio-de4db8f3.jpg",
       "folder": "uploads/publications",
       "type": "image"
+    },
+    {
+      "path": "/uploads/publications/screen-recording-2026-12-28-at-11-46-36-pm-0f333bed.mov",
+      "name": "screen-recording-2026-12-28-at-11-46-36-pm-0f333bed.mov",
+      "folder": "uploads/publications",
+      "type": "video"
     },
     {
       "path": "/uploads/publications/screenshot-2026-12-28-at-10-25-46-pm-b917f2ca.png",
