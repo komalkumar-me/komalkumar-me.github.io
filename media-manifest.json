@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T19:47:55.149Z",
+  "generated": "2026-12-28T19:55:18.262Z",
   "files": [
     {
       "path": "/blog-media/safe-diffusion-r1/image-01.png",
@@ -358,6 +358,12 @@
     {
       "path": "/uploads/publications/screenshot-2026-12-28-at-11-24-21-pm-832dce80.png",
       "name": "screenshot-2026-12-28-at-11-24-21-pm-832dce80.png",
+      "folder": "uploads/publications",
+      "type": "image"
+    },
+    {
+      "path": "/uploads/publications/screenshot-2026-12-28-at-11-54-30-pm-aa4bed20.png",
+      "name": "screenshot-2026-12-28-at-11-54-30-pm-aa4bed20.png",
       "folder": "uploads/publications",
       "type": "image"
     },
