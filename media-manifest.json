@@ -1,0 +1,311 @@
+{
+  "generated": "2026-12-28T16:59:20.707Z",
+  "files": [
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-01.png",
+      "name": "image-01.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-02.png",
+      "name": "image-02.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-03.webp",
+      "name": "image-03.webp",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-04.png",
+      "name": "image-04.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-05.webp",
+      "name": "image-05.webp",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-06.png",
+      "name": "image-06.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-07.png",
+      "name": "image-07.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-08.png",
+      "name": "image-08.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-09.png",
+      "name": "image-09.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-10.png",
+      "name": "image-10.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-11.png",
+      "name": "image-11.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-12.png",
+      "name": "image-12.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/image-13.png",
+      "name": "image-13.png",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/poster-01.webp",
+      "name": "poster-01.webp",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/safe-diffusion-r1/video-01.mp4",
+      "name": "video-01.mp4",
+      "folder": "blog-media/safe-diffusion-r1",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/image-01.png",
+      "name": "image-01.png",
+      "folder": "blog-media/smol-world",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/smol-world/image-02.png",
+      "name": "image-02.png",
+      "folder": "blog-media/smol-world",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/smol-world/image-03.png",
+      "name": "image-03.png",
+      "folder": "blog-media/smol-world",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/smol-world/image-04.png",
+      "name": "image-04.png",
+      "folder": "blog-media/smol-world",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/smol-world/image-05.png",
+      "name": "image-05.png",
+      "folder": "blog-media/smol-world",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/smol-world/image-06.png",
+      "name": "image-06.png",
+      "folder": "blog-media/smol-world",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/smol-world/poster-01.png",
+      "name": "poster-01.png",
+      "folder": "blog-media/smol-world",
+      "type": "image"
+    },
+    {
+      "path": "/blog-media/smol-world/video-01.mp4",
+      "name": "video-01.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-02.mp4",
+      "name": "video-02.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-03.mp4",
+      "name": "video-03.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-04.mp4",
+      "name": "video-04.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-05.mp4",
+      "name": "video-05.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-06.mp4",
+      "name": "video-06.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-07.mp4",
+      "name": "video-07.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-08.mp4",
+      "name": "video-08.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-09.mp4",
+      "name": "video-09.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-10.mp4",
+      "name": "video-10.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-11.mp4",
+      "name": "video-11.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-12.mp4",
+      "name": "video-12.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-13.mp4",
+      "name": "video-13.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-14.mp4",
+      "name": "video-14.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-15.mp4",
+      "name": "video-15.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-16.mp4",
+      "name": "video-16.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-17.mp4",
+      "name": "video-17.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-18.mp4",
+      "name": "video-18.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-19.mp4",
+      "name": "video-19.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-20.mp4",
+      "name": "video-20.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-21.mp4",
+      "name": "video-21.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-22.mp4",
+      "name": "video-22.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-23.mp4",
+      "name": "video-23.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-24.mp4",
+      "name": "video-24.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/blog-media/smol-world/video-25.mp4",
+      "name": "video-25.mp4",
+      "folder": "blog-media/smol-world",
+      "type": "video"
+    },
+    {
+      "path": "/showcase-media/physics-gen/motion-control.mp4",
+      "name": "motion-control.mp4",
+      "folder": "showcase-media/physics-gen",
+      "type": "video"
+    },
+    {
+      "path": "/showcase-media/physics-gen/stroke-generation.gif",
+      "name": "stroke-generation.gif",
+      "folder": "showcase-media/physics-gen",
+      "type": "image"
+    },
+    {
+      "path": "/showcase-media/physics-gen/vector-field.gif",
+      "name": "vector-field.gif",
+      "folder": "showcase-media/physics-gen",
+      "type": "image"
+    },
+    {
+      "path": "/showcase-media/physics-gen/wave-transport.mp4",
+      "name": "wave-transport.mp4",
+      "folder": "showcase-media/physics-gen",
+      "type": "video"
+    }
+  ]
+}
