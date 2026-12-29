@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T20:25:23.226Z",
+  "generated": "2026-12-29T22:23:16.471Z",
   "files": [
     {
       "path": "/blog-media/safe-diffusion-r1/image-01.png",
@@ -282,6 +282,24 @@
       "name": "video-25.mp4",
       "folder": "blog-media/smol-world",
       "type": "video"
+    },
+    {
+      "path": "/showcase-media/deft/object-composition.jpg",
+      "name": "object-composition.jpg",
+      "folder": "showcase-media/deft",
+      "type": "image"
+    },
+    {
+      "path": "/showcase-media/deft/personalization.jpg",
+      "name": "personalization.jpg",
+      "folder": "showcase-media/deft",
+      "type": "image"
+    },
+    {
+      "path": "/showcase-media/deft/universal-generation.jpg",
+      "name": "universal-generation.jpg",
+      "folder": "showcase-media/deft",
+      "type": "image"
     },
     {
       "path": "/showcase-media/physics-gen/motion-control.mp4",
